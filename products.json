@@ -1,0 +1,44 @@
+[
+  {
+    "sku": "AVA55010MTS",
+    "brand": "Andrew commscope",
+    "model": "10-meter piece of AVA5-50FX cable",
+    "file_sku": "AVA55010MTS"
+  },
+  {
+    "sku": "FSJ150A1000",
+    "brand": "Andrew commscope",
+    "model": "HELIAX 1/4\" coaxial cable",
+    "file_sku": "FSJ150A1000"
+  },
+  {
+    "sku": "MRF45D",
+    "brand": "cobra",
+    "model": "vhf radio",
+    "file_sku": "MRF45D"
+  },
+  {
+    "sku": "MRHH150",
+    "brand": "cobra",
+    "model": "handheld vhf ",
+    "file_sku": "MRHH150"
+  },
+  {
+    "sku": "EV4008TURBOA",
+    "brand": "epcom",
+    "model": "DVR 8 Channel TurboHD",
+    "file_sku": "EV4008TURBOA"
+  },
+  {
+    "sku": "LPA1900LUPD",
+    "brand": "epcom",
+    "model": "Linear Power Amplifier for Outdoor Amplifiers",
+    "file_sku": "LPA1900LUPD"
+  },
+  {
+    "sku": "MRHH150",
+    "brand": "cobra",
+    "model": "handheld vhf ",
+    "file_sku": "MRHH150_1"
+  }
+]

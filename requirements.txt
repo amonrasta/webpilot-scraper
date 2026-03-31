@@ -1,0 +1,9 @@
+pandas
+openpyxl
+selenium
+webdriver-manager
+requests
+beautifulsoup4
+python-dotenv
+pytest
+pytest-xdist

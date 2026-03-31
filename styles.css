@@ -1,0 +1,262 @@
+/* Webpilot Product Styles - Professional Formatting */
+h1, h2, h3, h4 {
+    font-family: Oswald, "Oswald ExtraLight", "Oswald Medium", "Oswald SemiBold";
+    text-transform: uppercase;
+    color: #11597B;
+    font-variant: small-caps;
+    margin-top: 1.5em;
+    margin-bottom: 1em;
+}
+
+h1 {
+    font-size: 2em;
+    text-align: center;
+    border-bottom: 2px solid #11597B;
+    padding-bottom: 0.5em;
+}
+
+h2 {
+    font-size: 1.5em;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 0.3em;
+}
+
+h3 {
+    font-size: 1.2em;
+    color: #0d4a68;
+}
+
+p {
+    font-family: Calibri, Arial, sans-serif;
+    line-height: 1.6;
+    margin-bottom: 1em;
+    color: #333;
+}
+
+body {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #fff;
+    font-family: Calibri, Arial, sans-serif;
+}
+
+.blue {
+    color: #11597B;
+    font-style: italic;
+    font-weight: 500;
+    background-color: #f0f8ff;
+    padding: 10px;
+    border-left: 4px solid #11597B;
+    margin: 15px 0;
+}
+
+strong, b {
+    color: #0d4a68;
+    font-weight: 600;
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-family: Calibri, Arial, sans-serif;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+table th {
+    background: linear-gradient(135deg, #11597B 0%, #0d4a68 100%);
+    color: white;
+    font-family: Calibri, Arial, sans-serif;
+    font-weight: 700;
+    font-size: 12px;
+    vertical-align: middle;
+    padding: 12px 16px;
+    letter-spacing: -0.2px;
+    word-break: break-word;
+    border: 1px solid #0d4a68;
+    text-align: left;
+}
+
+table td {
+    font-family: Calibri, Arial, sans-serif;
+    font-weight: 200;
+    font-size: 12px;
+    padding: 16px;
+    vertical-align: middle;
+    text-align: left;
+    word-break: break-word;
+    border: 1px solid #d9d9d9;
+    background-color: #fff;
+}
+
+table tr:nth-child(even) td {
+    background-color: #f9f9f9;
+}
+
+table tr:hover td {
+    background-color: #f0f8ff;
+}
+
+/* Simple table without alternating colors */
+table.specs-table th {
+    background-color: #11597B;
+    color: white;
+    font-weight: 700;
+    text-align: left;
+    width: 30%;
+}
+
+table.specs-table td {
+    text-align: left;
+}
+
+/* Section headers in tables */
+td.section-header {
+    background-color: #f0f8ff;
+    color: #11597B;
+    font-weight: 700;
+    text-align: left;
+    border-width: 2px 0px 1px;
+    border-style: solid;
+    border-color: #11597B;
+    padding: 12px 8px;
+    font-size: 14px;
+}
+
+td.section-header h3 {
+    margin: 0;
+    color: #11597B;
+    font-size: 16px;
+}
+
+/* List Styling */
+ul.feature-list {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+ul.feature-list li {
+    margin-bottom: 12px;
+    font-family: Calibri, Arial, sans-serif;
+    position: relative;
+    padding-left: 25px;
+}
+
+ul.feature-list li:before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #11597B;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+ol {
+    padding-left: 25px;
+    margin-bottom: 1em;
+}
+
+ol li {
+    margin-bottom: 12px;
+    padding-left: 10px;
+    line-height: 1.6;
+}
+
+/* Key-value pairs */
+.key-value-pair {
+    margin: 8px 0;
+    display: flex;
+    align-items: flex-start;
+}
+
+.key-value-pair .key {
+    font-weight: bold;
+    color: #11597B;
+    min-width: 150px;
+    margin-right: 10px;
+}
+
+.key-value-pair .value {
+    flex: 1;
+}
+
+/* Specification styling */
+.spec-item {
+    margin-bottom: 20px;
+    border-left: 3px solid #11597B;
+    padding-left: 15px;
+    background-color: #f9f9f9;
+    padding: 10px 15px;
+    border-radius: 0 4px 4px 0;
+}
+
+.spec-item .spec-name {
+    font-weight: bold;
+    color: #11597B;
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.spec-item .spec-value {
+    display: block;
+    color: #333;
+    line-height: 1.5;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 1.5em;
+    }
+
+    h2 {
+        font-size: 1.3em;
+    }
+
+    h3 {
+        font-size: 1.1em;
+    }
+
+    table {
+        font-size: 11px;
+    }
+
+    table th, table td {
+        padding: 8px;
+    }
+
+    .key-value-pair {
+        flex-direction: column;
+    }
+
+    .key-value-pair .key {
+        min-width: auto;
+        margin-bottom: 5px;
+    }
+}
+
+/* Print styles */
+@media print {
+    body {
+        padding: 0;
+        max-width: none;
+    }
+
+    .blue {
+        background: none;
+        border-left: none;
+        padding: 0;
+        color: #11597B;
+    }
+
+    table tr:hover td {
+        background-color: transparent;
+    }
+}
